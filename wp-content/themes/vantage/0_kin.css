@@ -1,0 +1,164 @@
+.row{
+	background:#fff;
+	box-shadow: 0px 2px 3px rgba(0, 0, 0, 0.1);
+	padding: 40px;
+	margin-bottom: 20px;
+
+}
+
+.row p:last-of-type{
+	margin-bottom:0;
+}
+
+.row p{
+	color:#333;
+}
+
+.row h2{
+	font-size:22px;
+	margin:0 0 15px 0px;
+	text-transform: uppercase;
+	color:#004E71;
+}
+
+.row.id{
+	background:#248CC8;
+	color:#fff;
+	padding: 10px 30px;
+}
+
+.photos .swiper-slide{
+	aspect-ratio: 1;
+	position: relative;
+	overflow:hidden;
+}
+
+.photos .image{
+	width:100%;
+	height:100%;
+	position: absolute;
+
+}
+.photos .mySwiper2, .photos .mySwiper{
+	max-width: 700px;
+}
+.swiper-button-next,  .swiper-button-prev{
+	background:#aaa;
+}
+.row.title h2{
+	font-size:30px;
+	text-transform: unset;
+	color:#333;
+	margin:0px;
+}
+
+ .photos .swiper {
+	width: 100%;
+	height: 100%;
+  }
+
+  .photos .swiper-slide {
+	text-align: center;
+	font-size: 18px;
+	background: #fff;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+  }
+
+  .photos .swiper-slide img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+  }
+
+
+
+  .photos .swiper {
+	width: 100%;
+	height: 300px;
+	margin-left: auto;
+	margin-right: auto;
+  }
+
+  .photos .swiper-slide {
+	background-size: cover;
+	background-position: center;
+  }
+
+ .photos  .mySwiper2 {
+	height: 80%;
+	width: 100%;
+  }
+
+ .photos .mySwiper {
+	height: 20%;
+	box-sizing: border-box;
+	padding: 10px 0;
+  }
+
+  .photos .mySwiper .swiper-slide {
+	width: 25%;
+	height: 100%;
+	opacity: 0.4;
+  }
+
+  .photos .mySwiper .swiper-slide-thumb-active {
+	opacity: 1;
+  }
+
+  .photos .swiper-slide img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+  }
+
+  .filled .post-img{
+
+	  justify-content: center;
+		  display: flex	;
+		  align-items: center;
+  }
+
+  .filled .post-img img, .filled h3{
+
+	  opacity: .2;
+  }
+.main-loop-lists .listing-entry{
+	position: relative;
+}
+.listing-entry.filled .box{
+	position: relative;
+}
+.filled-bug{
+	text-align:center;
+	position: absolute;
+	width: 80px;
+	background: #0594c3;
+	border-radius:50%;
+	z-index: 3;
+	color:#fff;
+	font-size:14px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 80px;
+}
+
+@media only screen and (max-width: 680px) {
+
+  .row{
+	  padding:20px;
+  }
+  .row.title h2 {
+  font-size: 20px;
+  }
+  .row h2 {
+  font-size: 16px;
+  }
+  .row p {
+	font-size: 14px;
+	}
+}

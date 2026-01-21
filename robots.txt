@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://therightfitbc.org/sitemap.xml
